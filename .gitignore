@@ -1,0 +1,12 @@
+*.log
+.DS_Store
+dist/
+build/
+.idea/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.cache/
+AGENTS.md
+*.swp
