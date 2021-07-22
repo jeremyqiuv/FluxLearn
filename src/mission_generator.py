@@ -30,8 +30,9 @@ def serialize_mission(mission: Dict[str, str]) -> str:
 
 
 def main() -> None:
-    mission = build_mission()
-    print(serialize_mission(mission))
+    from src.cli import main as cli_main
+
+    cli_main()
 
 
 if __name__ == "__main__":
