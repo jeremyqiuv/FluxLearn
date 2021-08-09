@@ -2,6 +2,7 @@ import random
 from dataclasses import dataclass
 from typing import Dict, Sequence
 
+from src.formatting import format_entry
 from src.mission_data import MISSION_CLUSTERS
 
 
@@ -26,7 +27,7 @@ def build_mission() -> Dict[str, str]:
 
 def serialize_mission(mission: Dict[str, str]) -> str:
     """Create a human-friendly output that can later be piped to a web UI."""
-    return "\n".join(f"{key.title().replace('_', ' ')}: {value}" for key, value in mission.items())
+    return "\n".join(format_entry(key, value) for key, value in mission.items())
 
 
 def main() -> None:
