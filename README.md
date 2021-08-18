@@ -32,3 +32,4 @@ AuroraStudyCompanion is a solo-built mission generator that keeps my study sprin
 - `src.mission_generator` builds missions and hands off to the CLI glue.
 - `src/cli` parses arguments, seeds randomness, and keeps the `MissionLog` in sync.
 - `src/logbook` is my lightweight record that later informs the changelog updates in docs.
+- `src/serialization` formats missions for JSON exports, which I pretend will feed a future endpoint.
