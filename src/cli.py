@@ -6,6 +6,7 @@ from typing import Optional, Sequence
 
 from src.logbook import MissionLog
 from src.mission_generator import build_mission, serialize_mission
+from src.themes import describe_theme
 
 
 def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
@@ -26,6 +27,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
         help="Optional note describing the run (gets logged).",
     )
     parser.add_argument("--seed", type=int, help="Seed randomness for reproducible runs.")
+    parser.add_argument("--theme", help="Optional theme label for this session.")
     return parser.parse_args(argv)
 
 
@@ -34,6 +36,11 @@ def main(argv: Optional[Sequence[str]] = None) -> None:
 
     if args.seed is not None:
         random.seed(args.seed)
+
+    if args.theme:
+        description = describe_theme(args.theme)
+        hint = description or "No special details for that tag, keeping it loose."
+        print(f"[theme {args.theme}] {hint}", end="\n\n")
 
     log = MissionLog()
     for index in range(args.count):
