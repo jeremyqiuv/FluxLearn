@@ -25,6 +25,7 @@ AuroraStudyCompanion is a solo-built mission generator that keeps my study sprin
 
 - `python -m src.mission_generator -n 2` regenerates two missions and prints a human-friendly summary.
 - `aurora-study --count 3 --note "afternoon filler"` is the CLI entrypoint if I ever make a wrapper script.
+- `aurora-study --export missions.json` appends the output to a plaintext JSON backlog for later review.
 
 ## Modules
 

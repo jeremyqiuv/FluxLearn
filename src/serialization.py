@@ -13,4 +13,7 @@ def mission_to_json(mission: Dict[str, str]) -> str:
 def dump_mission(mission: Dict[str, str], path: Path) -> None:
     """Append the mission to a file for future retrospectives."""
     payload = mission_to_json(mission)
-    path.write_text(payload + "\n", encoding="utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a", encoding="utf-8") as handle:
+        handle.write(payload)
+        handle.write("\n")
