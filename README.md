@@ -14,12 +14,12 @@ AuroraStudyCompanion is a solo-built mission generator that keeps my study sprin
 2. `checkpoint`: records a ritual reminder ("fill a two-sentence post about what worked" or "arch photo notes for the next sprint").
 3. `micro_challenge`: asks for a bite-sized spin on creativity ("sketch a dependency story" or "draft a lesson tweet about the experiment").
 
-- ## TODO
+## TODO
 
 - Flesh out a modular mission generator with reusable data files and helpers.
 - Add CLI tooling so I can quickly regenerate missions while pretending this is a real dev workflow.
 - Maintain a changelog-style log of decisions per mini-commit, then write about it in README per iteration.
- - Document how each module ties together for anyone pretending to follow along.
+- Document how each module ties together for anyone pretending to follow along.
 
 ## Usage
 

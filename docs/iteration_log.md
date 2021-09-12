@@ -6,3 +6,4 @@
 4. *2021-07-22* — Wired a CLI layer so I can generate missions with arguments and notes.
 5. *2021-08-18* — Added serialization helpers so missions can be dumped for posterity.
 6. *2021-09-03* — Added a CLI export option so I could drop mission JSON into a backlog.
+7. *2021-09-12* — Tidy README copy so the TODO section and usage notes read smoothly.
